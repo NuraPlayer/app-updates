@@ -1,22 +1,22 @@
 {
-    "versionCode":  961,
-    "versionName":  "V2-mobile.420",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v961/nura-player-mobile.apk",
-    "sha256":  "e71381eec4a2f18609e2f42fe4a29e8e5de063be67403c017a65248d5ebcd8c2",
+    "versionCode":  988,
+    "versionName":  "V2-mobile.446",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v988/nura-player-mobile.apk",
+    "sha256":  "a5c38df481252485f75d078b726af59f8f593ae628e6ef8ffa52be01d371bdc2",
     "updateNotes":  "Updates and bug fixes",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v961/nura-player-mobile-api28.dm",
-                         "sha256":  "7b1a903f794d6448ea3545cdfab37067c54399abed8e6fdc66a66d6b44109262"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v988/nura-player-mobile-api28.dm",
+                         "sha256":  "b60d592d78d6ca682c0ba86605f2bc4e41d6d80fb816761ece4255cbbc1c6d43"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v961/nura-player-mobile-api31.dm",
-                         "sha256":  "fce11b4141ee0f1618479d593c8a6f7a7dc467678ea9284971f92ef447c3e09c"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v988/nura-player-mobile-api31.dm",
+                         "sha256":  "ee362f6e43c651024e42b134d1e57c340286a03d2460b571197a51635f6fdae3"
                      }
                  ]
 }

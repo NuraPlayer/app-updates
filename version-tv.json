@@ -1,22 +1,22 @@
 {
-    "versionCode":  996,
-    "versionName":  "V2-tv.455",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v996/nura-player-tv.apk",
-    "sha256":  "e3534d712f5cd9f93f2ce967bd4947414dd5b309c35b1b9409ffa12ef98cf42c",
+    "versionCode":  1006,
+    "versionName":  "V2-tv.466",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1006/nura-player-tv.apk",
+    "sha256":  "2dd7cdd3401a614318dbcfec42b94d7a227600e71550d2e2f6ff90d7047d7a77",
     "updateNotes":  "Updates and bug fixes",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v996/nura-player-tv-api28.dm",
-                         "sha256":  "6b0dfe2bb58a01a16f4ede58dbfe6fcfcdf54f18eb97aedcc87d28ae6159d3d2"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1006/nura-player-tv-api28.dm",
+                         "sha256":  "30cd69cbc1207d148063010da59b15d287e1d279521c5e6f6a91b6738872dbbd"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v996/nura-player-tv-api31.dm",
-                         "sha256":  "12474d2ac510e2f4290237869605f7ad09f58607f963c7d4f5421f7a9882948e"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1006/nura-player-tv-api31.dm",
+                         "sha256":  "5b29fd488970f5e977a1308b470ed52dd3e46a7b42be9d7c7ea49920afc294a3"
                      }
                  ]
 }

@@ -1,22 +1,22 @@
 {
-    "versionCode":  1014,
-    "versionName":  "V2-mobile.493",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1014/nura-player-mobile.apk",
-    "sha256":  "97e24f67ffe7ba79bb6a5a0f47c01832022171b300bdf125e4037c57759865a5",
-    "updateNotes":  "Updates and bug fixes",
+    "versionCode":  1021,
+    "versionName":  "V2-mobile.494",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1021/nura-player-mobile.apk",
+    "sha256":  "29991b35f70a63ce56950e39c130544e412b0512fcc0f46b3ac6699ee017fdd0",
+    "updateNotes":  "New: Merged playlists in Settings - tick your other playlists to show them on this device as one list. Sports Hub: better channel matching, and Live now shows your teams first.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1014/nura-player-mobile-api28.dm",
-                         "sha256":  "04f669a8304c4895fe7849e5e2bafa5d4b8ecbecb7b42b6ccd259f630b5e632d"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1021/nura-player-mobile-api28.dm",
+                         "sha256":  "ea6e303cdc4fa2f155c47389ab80f136ed818c4156ea8de1be2513586860ef3b"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1014/nura-player-mobile-api31.dm",
-                         "sha256":  "5a5490420a80e9c9fe0dc6e189d166f11436f34a28841eaeb463841fbbceef66"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1021/nura-player-mobile-api31.dm",
+                         "sha256":  "db393a7283f55048c41366ef80c963a7357061d82f63153085dd4ec671ce9693"
                      }
                  ]
 }

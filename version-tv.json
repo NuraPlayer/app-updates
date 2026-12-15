@@ -1,22 +1,22 @@
 {
-    "versionCode":  1025,
-    "versionName":  "V2-tv.497",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1025/nura-player-tv.apk",
-    "sha256":  "9c12869a661a85c89a158820190cafd356a29b9a55677e1ec9a798626b989557",
-    "updateNotes":  "Google Home, Home Assistant and the notification now show the programme on air.",
+    "versionCode":  1026,
+    "versionName":  "V2-tv.499",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1026/nura-player-tv.apk",
+    "sha256":  "25419cce46319a599a748dbd4750c7f1d578d8038ca5ba3e5d3e8ecec1d805ad",
+    "updateNotes":  "Your phone\u0027s lock screen and notification shade now show the programme that\u0027s on, with the channel logo and play/pause controls.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1025/nura-player-tv-api28.dm",
-                         "sha256":  "b956b8f2fe526e2074862b2ac1d4f28d2a6e312c2a2d7d9164ba3802a361bd82"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1026/nura-player-tv-api28.dm",
+                         "sha256":  "73ab1c63a08cc11a6c2e24563e1f50c0ea58502715d2d3fdf8e30c18c4729ec9"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1025/nura-player-tv-api31.dm",
-                         "sha256":  "d98c92c0ca4de0f2b75a7586cc7bad60d35e628b3c7ac8590ddfeb79720cc8c5"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1026/nura-player-tv-api31.dm",
+                         "sha256":  "a9ba9996c62e96410a067f2b5192da40cb20ae3ea7601731bd20a44f7d11c61e"
                      }
                  ]
 }

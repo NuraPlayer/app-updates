@@ -1,22 +1,22 @@
 {
-    "versionCode":  1036,
-    "versionName":  "V2-mobile.503",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1036/nura-player-mobile.apk",
-    "sha256":  "954aab787bfe9c039741d42f933689180bb995d994ec7bc07adf5438edd450e8",
-    "updateNotes":  "Recordings now say why they failed or ended early. Watching a channel that is recording no longer needs a second provider connection. \u0027Nura Lifetime\u0027 in Settings is now \u0027Nura Pro\u0027.",
+    "versionCode":  1039,
+    "versionName":  "V2-mobile.510",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1039/nura-player-mobile.apk",
+    "sha256":  "52becd30c809d83e1c3f0ccc73b1c8e1dcc8da9a62ec03e31f2701e9af8d4abe",
+    "updateNotes":  "New phone remote: a redesigned Control your TV screen with a now-playing card, shortcuts to every section (your own order), a round pad with OK, playback keys, volume, channel and Last channel.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1036/nura-player-mobile-api28.dm",
-                         "sha256":  "1318346b6c8785cbd1ae830dc01a52cf22ea25243082d8feba62036bc89e493f"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1039/nura-player-mobile-api28.dm",
+                         "sha256":  "e7b6491f2579cca7c0b80051e3f22666081de6b9b14f73bba1b4f7c7e074c205"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1036/nura-player-mobile-api31.dm",
-                         "sha256":  "223e63510feda23e8edc92e3454a7e2da9c845384572d802a9514bdf4cbf66dc"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1039/nura-player-mobile-api31.dm",
+                         "sha256":  "316c764373bd0f27dc3c44fb7bcc601e7b0d42b8205aea657de3a77157da9e4c"
                      }
                  ]
 }

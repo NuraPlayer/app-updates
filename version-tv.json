@@ -1,22 +1,22 @@
 {
-    "versionCode":  1036,
-    "versionName":  "V2-tv.503",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1036/nura-player-tv.apk",
-    "sha256":  "d2216061d8f92058741697833de92affff3132a49876db569ce9919dc327eac9",
-    "updateNotes":  "Recordings now say why they failed or ended early. Watching a channel that is recording no longer needs a second provider connection. \u0027Nura Lifetime\u0027 in Settings is now \u0027Nura Pro\u0027.",
+    "versionCode":  1039,
+    "versionName":  "V2-tv.510",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1039/nura-player-tv.apk",
+    "sha256":  "dcb9185820588c30a7444f47460fe9b36b65ff01683ba92a15cc7c1f9b4739c0",
+    "updateNotes":  "New phone remote: a redesigned Control your TV screen with a now-playing card, shortcuts to every section (your own order), a round pad with OK, playback keys, volume, channel and Last channel.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1036/nura-player-tv-api28.dm",
-                         "sha256":  "243acb540299babe519130e0ffcb45105b0dd82b565e2364dc775d98a9347888"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1039/nura-player-tv-api28.dm",
+                         "sha256":  "0708c70794ecf667a41c8d85af8248b17c8faf7315a913be63262b38738b4110"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1036/nura-player-tv-api31.dm",
-                         "sha256":  "87d4345a13b9dcdc080e854eee54a94c7a078a9f47518047850f11b270526181"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1039/nura-player-tv-api31.dm",
+                         "sha256":  "a77e1ef5f45e9b6c74679cf78573f87c245f7c558b650f6e02025e1e2cce0eaa"
                      }
                  ]
 }

@@ -1,22 +1,22 @@
 {
-    "versionCode":  1033,
-    "versionName":  "V2-mobile.502",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1033/nura-player-mobile.apk",
-    "sha256":  "97ffc0945a63444488ef9ac5e581679aae791b5a4900c12c11c7f75787beede5",
-    "updateNotes":  "External player can now be set to Movies \u0026 series only (live TV stays in Nura). Nura now tells you when no video app is installed. Fixed a crash on some TV boxes while the guide loads.",
+    "versionCode":  1036,
+    "versionName":  "V2-mobile.503",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1036/nura-player-mobile.apk",
+    "sha256":  "954aab787bfe9c039741d42f933689180bb995d994ec7bc07adf5438edd450e8",
+    "updateNotes":  "Recordings now say why they failed or ended early. Watching a channel that is recording no longer needs a second provider connection. \u0027Nura Lifetime\u0027 in Settings is now \u0027Nura Pro\u0027.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1033/nura-player-mobile-api28.dm",
-                         "sha256":  "c67cc764b8221e5c97c3dcd8ce38ea6d57720db5d7782928432f102e209342d8"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1036/nura-player-mobile-api28.dm",
+                         "sha256":  "1318346b6c8785cbd1ae830dc01a52cf22ea25243082d8feba62036bc89e493f"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1033/nura-player-mobile-api31.dm",
-                         "sha256":  "4704dba973b034636e0d6a9254d563c22c680be7adec9463e1a181c5e357c403"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1036/nura-player-mobile-api31.dm",
+                         "sha256":  "223e63510feda23e8edc92e3454a7e2da9c845384572d802a9514bdf4cbf66dc"
                      }
                  ]
 }

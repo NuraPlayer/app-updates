@@ -1,22 +1,22 @@
 {
-    "versionCode":  1041,
-    "versionName":  "V2-tv.513",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1041/nura-player-tv.apk",
-    "sha256":  "74d916128ecfb57744410efb44b3955fe01b7c10dbdbe7221a82b519d1de8b1d",
-    "updateNotes":  "Sports Hub: watch up to 4 live matches together in Multi-view; match reminders switch to the match at kick-off; the phone remote shows the live score.",
+    "versionCode":  1044,
+    "versionName":  "V2-tv.514",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1044/nura-player-tv.apk",
+    "sha256":  "82996b9bc80cd80a11be4c89540f02333466207ddd3b372dae8ee5a7be715ff4",
+    "updateNotes":  "Sports Hub: Watch the goals plays every goal\u0027s replay back to back. Phone remote: Info and Menu now work on every TV box, and Formuler boxes get an extra row with the colour keys, Groups, Favourite and Recent.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1041/nura-player-tv-api28.dm",
-                         "sha256":  "c4e47e06da8e657a3d77f61b2840747825fb5082a41c2e377352663bcb97e4a8"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1044/nura-player-tv-api28.dm",
+                         "sha256":  "43cef74bfee873e5124122fbf7fe67b1b80928ca4a9c08c6a7b8a1b6587d02f5"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1041/nura-player-tv-api31.dm",
-                         "sha256":  "7008c70c9fff782fa93ba3156be709ec8fc1094a540594813f76e7e07c7e3f1f"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1044/nura-player-tv-api31.dm",
+                         "sha256":  "16da973f9d7334ad73badee68bf891bf17daca1b53c6fa5f9266f5aa69b39cc6"
                      }
                  ]
 }

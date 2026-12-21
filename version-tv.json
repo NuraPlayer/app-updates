@@ -1,22 +1,22 @@
 {
-    "versionCode":  1064,
-    "versionName":  "V2-tv.519",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1064/nura-player-tv.apk",
-    "sha256":  "d5820a219b3bf84309f9d86e4bdae4f28c6582707901ea4d92b431d48f6deff4",
-    "updateNotes":  "Match pictures and team badges in the TV guide for event channels. Simple mode, Matte Red theme, Season stats in Sports Hub and other improvements.",
+    "versionCode":  1066,
+    "versionName":  "V2-tv.523",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1066/nura-player-tv.apk",
+    "sha256":  "b512569a508cacce70be8ff56b382f2f49608e8a662fbf702aefa451cf4bf766",
+    "updateNotes":  "Line reminders on Discord: Settings \u003e Your data gives a code to link your line in your provider\u0027s Discord server, then /expiry shows when your line ends and you get a message 7 days and 1 day before.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1064/nura-player-tv-api28.dm",
-                         "sha256":  "659cf17e43ed04e24a7e2aff0017ea02dcf1e4bdf5d2605c919b02ec5253628d"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1066/nura-player-tv-api28.dm",
+                         "sha256":  "ffe29531408d53bceb3005baed417e2ac27384e6ff6608b21d84e17ea720fa2f"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1064/nura-player-tv-api31.dm",
-                         "sha256":  "54677ba69941af719a4e23a2e31c3b8bbe4fae8aba8168caa8f6da56c3eadc63"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1066/nura-player-tv-api31.dm",
+                         "sha256":  "37dc1857b90dcfaf7f5236cbaf9e0d8bf390f35440ba9e7f8e9682b7ea205ab9"
                      }
                  ]
 }

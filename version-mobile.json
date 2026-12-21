@@ -1,22 +1,22 @@
 {
-    "versionCode":  1064,
-    "versionName":  "V2-mobile.519",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1064/nura-player-mobile.apk",
-    "sha256":  "6a740bc21a0581b985bdc47be355036bf212556e129d36dd0f175a7e4b5a190f",
-    "updateNotes":  "Match pictures and team badges in the TV guide for event channels. Simple mode, Matte Red theme, Season stats in Sports Hub and other improvements.",
+    "versionCode":  1066,
+    "versionName":  "V2-mobile.523",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1066/nura-player-mobile.apk",
+    "sha256":  "f233ae9d777ff8924ab64e0765d03a27b4f81caecc5eee2568ea773998c9ce47",
+    "updateNotes":  "Line reminders on Discord: Settings \u003e Your data gives a code to link your line in your provider\u0027s Discord server, then /expiry shows when your line ends and you get a message 7 days and 1 day before.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1064/nura-player-mobile-api28.dm",
-                         "sha256":  "37aa63aa018ee9e305aefde7dbfbc94fcb158958fbaa65f8ca3c4ed4978a85b7"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1066/nura-player-mobile-api28.dm",
+                         "sha256":  "6993d74a5be41dbec86774b2a14e2d3e7ee59ee5a19c238165363a3a8395be63"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1064/nura-player-mobile-api31.dm",
-                         "sha256":  "056f66f519297eef0ed94749cf26bd4fad9a906e12c98fc245d3783d6f7bdeec"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1066/nura-player-mobile-api31.dm",
+                         "sha256":  "db290593c67f5716343c4f609faa1337b3356f5a8b0774275a19a77ed8c36aa6"
                      }
                  ]
 }

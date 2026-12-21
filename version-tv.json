@@ -1,22 +1,22 @@
 {
-    "versionCode":  1066,
-    "versionName":  "V2-tv.523",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1066/nura-player-tv.apk",
-    "sha256":  "b512569a508cacce70be8ff56b382f2f49608e8a662fbf702aefa451cf4bf766",
-    "updateNotes":  "Line reminders on Discord: Settings \u003e Your data gives a code to link your line in your provider\u0027s Discord server, then /expiry shows when your line ends and you get a message 7 days and 1 day before.",
+    "versionCode":  1068,
+    "versionName":  "V2-tv.527",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1068/nura-player-tv.apk",
+    "sha256":  "006bd96c6a3df90b98561ddd6333c9b6d390fe83b0ca6892a836b5f2edf1f1a6",
+    "updateNotes":  "Tidier Settings: General is split into Starting and watching and What the app shows, and a new Your line section holds your provider, Nura Pro and, where your provider uses it, Line reminders on Discord.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1066/nura-player-tv-api28.dm",
-                         "sha256":  "ffe29531408d53bceb3005baed417e2ac27384e6ff6608b21d84e17ea720fa2f"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1068/nura-player-tv-api28.dm",
+                         "sha256":  "d6b4591b5ba917d7feca4fdccd2907914cc74ab16b053fdc23e8f1b4f5115812"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1066/nura-player-tv-api31.dm",
-                         "sha256":  "37dc1857b90dcfaf7f5236cbaf9e0d8bf390f35440ba9e7f8e9682b7ea205ab9"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1068/nura-player-tv-api31.dm",
+                         "sha256":  "1f7e4832bcc9ce8ccdb35008954efa7826895d090e2c17856e10edee022b0944"
                      }
                  ]
 }

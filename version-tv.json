@@ -1,22 +1,22 @@
 {
-    "versionCode":  1094,
-    "versionName":  "V2-tv.580",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1094/nura-player-tv.apk",
-    "sha256":  "b4190be01771486badbeaaac759f3044b86780043d48cc870f3ce399df507b4c",
-    "updateNotes":  "- The channel info panel is about half the size and covers much less of the picture.\n- TV: a new Nura keyboard for typing addresses, passwords, names and codes with the remote. It follows your colour theme, and one key switches to your device\u0027s own keyboard.\n- TV: the Search keyboard is smaller and easier to read.",
+    "versionCode":  1096,
+    "versionName":  "V2-tv.586",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1096/nura-player-tv.apk",
+    "sha256":  "6421ba8abf7ec6b4511f956e12eafa7cdb010c58518109af31d80d36d400c5b8",
+    "updateNotes":  "- Dynamic theme: Sports Hub, Movies and Series now each keep one colour while you scroll, instead of changing with every match or title.\n- Settings search now finds Colour theme and takes you straight to it.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1094/nura-player-tv-api28.dm",
-                         "sha256":  "c72613a3f0e15dd856d435ce6589e51c645c30bb3c3e16ca0d6aa9b8555633e4"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1096/nura-player-tv-api28.dm",
+                         "sha256":  "7772828853a546854afe6d4880fe3a9147d6a087fd8aa8ad69de400370a7b2d3"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1094/nura-player-tv-api31.dm",
-                         "sha256":  "0a77d8b9276e84fc0ec9d5d2d37229a1b29c34e6142dbfacc54540788954bfdf"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1096/nura-player-tv-api31.dm",
+                         "sha256":  "01ca9805cd7380eb3a7e84b5383bdf0bd2fc73b153bda1bda8634c05f2374306"
                      }
                  ]
 }

@@ -1,22 +1,22 @@
 {
-    "versionCode":  1068,
-    "versionName":  "V2-mobile.527",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1068/nura-player-mobile.apk",
-    "sha256":  "822030174ada779e45fabe8100896083412884aff871178d9f9468b5ac7d4223",
-    "updateNotes":  "Tidier Settings: General is split into Starting and watching and What the app shows, and a new Your line section holds your provider, Nura Pro and, where your provider uses it, Line reminders on Discord.",
+    "versionCode":  1092,
+    "versionName":  "V2-mobile.575",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1092/nura-player-mobile.apk",
+    "sha256":  "0dd08a16976eca93bc1c85d59c54a04ec546fef2b9dc1bce7889c29ee61d6100",
+    "updateNotes":  "New: Your sport tonight, one row of what matters to you today. Dynamic theme, which takes its colour from what you highlight, and a Matte Red theme. The channel info panel now shows the full title and description, time left and what is up next. If a channel is down or stuck on a repeated clip, Nura moves to another copy when your playlist has one. Backups work on devices paired with a code, and the pairing code is easier to copy. On phones, the full screen button keeps the picture sideways.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1068/nura-player-mobile-api28.dm",
-                         "sha256":  "86d1df8437bc0807a9cfc75bfbce5ef423378b86370d04114c54fc38fbab9b56"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1092/nura-player-mobile-api28.dm",
+                         "sha256":  "98dda88d0af7ccfe6b97a6e44e25bf76928466e7724ba21559c1c9a7c0cd8b71"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1068/nura-player-mobile-api31.dm",
-                         "sha256":  "f5734299f2a405d274b506d5e49b1a364e389b6998c29a71da363015cce9a798"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1092/nura-player-mobile-api31.dm",
+                         "sha256":  "53c4e5681038a5f1d3a5a54b391271384b031b38489c75f465f03c0c9d2e979b"
                      }
                  ]
 }

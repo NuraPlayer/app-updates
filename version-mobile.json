@@ -1,22 +1,22 @@
 {
-    "versionCode":  1096,
-    "versionName":  "V2-mobile.586",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1096/nura-player-mobile.apk",
-    "sha256":  "c119d877cbd29d5a9de5d3af6700f6eff480813d97ca227c7b8684d185adfaa0",
-    "updateNotes":  "- Dynamic theme: Sports Hub, Movies and Series now each keep one colour while you scroll, instead of changing with every match or title.\n- Settings search now finds Colour theme and takes you straight to it.",
+    "versionCode":  1102,
+    "versionName":  "V2-mobile.604",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1102/nura-player-mobile.apk",
+    "sha256":  "d8a0a782bac3c558ae66f5b65acd178d681d7bae43f9811d65ade6aad5bd6aee",
+    "updateNotes":  "- Same look on all your devices: your colour theme, subtitle and next episode choices can now follow you to every device on your line. Turn it on or off in Settings \u003e Playlists. Devices where you\u0027ve already picked your own settings stay as they are until you switch it on.\n- New match cards: goals and scores now pop up in a cleaner, sharper card with both team badges, and you can see a little of the picture through it. Nura\u0027s other messages match.\n- New plain colour themes, in Settings \u003e Advanced \u003e Colour theme.\n- Google Drive: link your account and play your saved recordings inside Nura.\n- If you have more than one playlist, Nura now keeps track of the right one after a restart.",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1096/nura-player-mobile-api28.dm",
-                         "sha256":  "1215a4428a113d8746810a0642bc87cd0afa9166ede9d00d817e5ac879f423a5"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1102/nura-player-mobile-api28.dm",
+                         "sha256":  "7fd571f40279fab59c193c08392beafcc4d88d035466256031e43c63307693dd"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1096/nura-player-mobile-api31.dm",
-                         "sha256":  "52bbcdaa43ffc5f225b1dcf58094229763068012f65c24395e9700d1c8e07b4a"
+                         "url":  "https://github.com/NuraPlayer/app-updates/releases/download/v1102/nura-player-mobile-api31.dm",
+                         "sha256":  "501deffd558572dab9364ad3a0a81971c2ead4f8fac4c7a5415b31883208c4f3"
                      }
                  ]
 }

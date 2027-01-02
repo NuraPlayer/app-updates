@@ -1,22 +1,22 @@
 {
-    "versionCode":  1154,
-    "versionName":  "V2-tv.710",
-    "updateUrl":  "https://files.nuraplayer.uk/download/v1154/nura-player-tv.apk",
-    "sha256":  "4b8fd9a0306f04b8350a2ef7d7bb7d0df084b899839afa56caa498277ac5939b",
-    "updateNotes":  "- Picture quality: hold OK on a programme to choose another copy of the channel (HD, HEVC, SD). It was called Versions\n- Settings now open a list to choose from, so no more pressing again and again\n- Start Nura with the TV works again. If the device asks, allow Display over other apps\n- Playlists on your other devices: a signed-out line no longer stops the sharing\n- Open on the last channel works again\n- Hiding or moving a group shows in the guide straight away\n- Saving and restoring a backup file works on Google TV\n- Parental controls ask you to set a PIN first, and clearing the guide asks before it does it\n- Times use the 24-hour clock on every screen",
+    "versionCode":  1155,
+    "versionName":  "V2-tv.712",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1155/nura-player-tv.apk",
+    "sha256":  "d4fce959cd27383afe084b4d23ca17c25ace13480eb289f6a396c9b66647202f",
+    "updateNotes":  "- Radio: if your playlist has radio groups, they now have their own section in the top menu. It only shows when there are radio stations\n- The station\u0027s logo fills the picture area while a radio station plays\n- Picture quality now also works on channels with short names, such as LA 1",
     "isForceUpdate":  false,
     "profiles":  [
                      {
                          "minApi":  28,
                          "maxApi":  30,
-                         "url":  "https://nuraplayer.uk/download/v1154/nura-player-tv-api28.dm",
-                         "sha256":  "854c6d7c00d23cc116663bd57fd03b61ce69908199b0bb2313fa2ec56c2f5e5e"
+                         "url":  "https://nuraplayer.uk/download/v1155/nura-player-tv-api28.dm",
+                         "sha256":  "6857f141d188d693d328f4a545e92c125b13f5f9c64ae3f4122fc20108cf9c7a"
                      },
                      {
                          "minApi":  31,
                          "maxApi":  2147483647,
-                         "url":  "https://nuraplayer.uk/download/v1154/nura-player-tv-api31.dm",
-                         "sha256":  "ce47adbab64f71207843b90d8c00d6a3803de8ee3695cc7350a2c87c0987b84e"
+                         "url":  "https://nuraplayer.uk/download/v1155/nura-player-tv-api31.dm",
+                         "sha256":  "6d212e7e5f66ea3db82d2023cfeac9322fd5d27b4e7aac7d67bd535d33871f3e"
                      }
                  ]
 }

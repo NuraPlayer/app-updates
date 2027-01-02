@@ -1,0 +1,22 @@
+{
+    "versionCode":  1154,
+    "versionName":  "V2-tv.710",
+    "updateUrl":  "https://files.nuraplayer.uk/download/v1154/nura-player-tv.apk",
+    "sha256":  "4b8fd9a0306f04b8350a2ef7d7bb7d0df084b899839afa56caa498277ac5939b",
+    "updateNotes":  "- Picture quality: hold OK on a programme to choose another copy of the channel (HD, HEVC, SD). It was called Versions\n- Settings now open a list to choose from, so no more pressing again and again\n- Start Nura with the TV works again. If the device asks, allow Display over other apps\n- Playlists on your other devices: a signed-out line no longer stops the sharing\n- Open on the last channel works again\n- Hiding or moving a group shows in the guide straight away\n- Saving and restoring a backup file works on Google TV\n- Parental controls ask you to set a PIN first, and clearing the guide asks before it does it\n- Times use the 24-hour clock on every screen",
+    "isForceUpdate":  false,
+    "profiles":  [
+                     {
+                         "minApi":  28,
+                         "maxApi":  30,
+                         "url":  "https://nuraplayer.uk/download/v1154/nura-player-tv-api28.dm",
+                         "sha256":  "854c6d7c00d23cc116663bd57fd03b61ce69908199b0bb2313fa2ec56c2f5e5e"
+                     },
+                     {
+                         "minApi":  31,
+                         "maxApi":  2147483647,
+                         "url":  "https://nuraplayer.uk/download/v1154/nura-player-tv-api31.dm",
+                         "sha256":  "ce47adbab64f71207843b90d8c00d6a3803de8ee3695cc7350a2c87c0987b84e"
+                     }
+                 ]
+}
